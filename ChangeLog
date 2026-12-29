@@ -1,3 +1,10 @@
+2026-12-29  Reini Urban  <reini.urban@gmail.com>
+
+	tests: Fix some gcc -pedantic warnings.
+	* tests/smtp.gperf (main): Change type of k to size_t. This fixes a
+	-Wsign-compare warning.
+	* tests/test2.c (main): Silence a -Wunused warning.
+
 2026-12-21  Reini Urban  <reini.urban@gmail.com>
 
 	input: Convert struct_decl to C++ string.

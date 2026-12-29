@@ -1,5 +1,11 @@
 2026-12-29  Reini Urban  <reini.urban@gmail.com>
 
+	Bump the version to 3.4-dev.
+	* src/version.cc (version_string): Bump.
+	* tests/*.exp: Update.
+
+2026-12-29  Reini Urban  <reini.urban@gmail.com>
+
 	tests: Fix some gcc -pedantic warnings.
 	* tests/smtp.gperf (main): Change type of k to size_t. This fixes a
 	-Wsign-compare warning.
